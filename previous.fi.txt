@@ -1,4 +1,4 @@
-# .fi domain names (politely) extracted from https://odata.domain.fi on 21Dec2026 02:47 UTC
+# .fi domain names (politely) extracted from https://odata.domain.fi on 22Dec2026 02:43 UTC
 0-0-outlet.fi.
 0-100.fi.
 0-koodi.fi.
@@ -384,6 +384,7 @@
 131.fi.
 1325.fi.
 13375.fi.
+1337x.fi.
 13456.fi.
 137.fi.
 13fishing.fi.
@@ -1083,7 +1084,6 @@
 360digital.fi.
 360esittelyt.fi.
 360finland.fi.
-360footage.fi.
 360insite.fi.
 360it.fi.
 360journalismia.fi.
@@ -2110,6 +2110,7 @@
 7n.fi.
 7o.fi.
 7oc.fi.
+7oceans.fi.
 7oikein.fi.
 7p.fi.
 7paivaa.fi.
@@ -2132,6 +2133,7 @@
 7up.fi.
 7veljesta.fi.
 7x.fi.
+7x7.fi.
 7z.fi.
 8-0.fi.
 8-caravan.fi.
@@ -2671,6 +2673,7 @@ aa-elektroniikka.fi.
 aa-energi.fi.
 aa-lux.fi.
 aa-muutto.fi.
+aa-ohjaamo.fi.
 aa-paja.fi.
 aa-pintarakennus.fi.
 aa-r.fi.
@@ -6015,7 +6018,6 @@ advansis.fi.
 advansor.fi.
 advanspace.fi.
 advanssi.fi.
-advantage.fi.
 advantageaustria.fi.
 advantagedesign.fi.
 advantagenordic.fi.
@@ -8329,10 +8331,8 @@ aikakeskus.fi.
 aikakirja.fi.
 aikakirjat.fi.
 aikakirjatili.fi.
-aikakiuas.fi.
 aikakonnat.fi.
 aikakortti.fi.
-aikakota.fi.
 aikakoteja.fi.
 aikakustannus.fi.
 aikakuva.fi.
@@ -8350,7 +8350,6 @@ aikalvi.fi.
 aikama.fi.
 aikamaailma.fi.
 aikamahdoton.fi.
-aikamaja.fi.
 aikamaster.fi.
 aikamatkajouluun.fi.
 aikamatkakannakselle.fi.
@@ -8396,7 +8395,6 @@ aikarokottaa.fi.
 aikarulla.fi.
 aikas.fi.
 aikasahko.fi.
-aikasauna.fi.
 aikaseikkailu.fi.
 aikashop.fi.
 aikasi.fi.
@@ -10907,6 +10905,7 @@ akatlkv.fi.
 akatools.fi.
 akatsastus.fi.
 akatv.fi.
+akaudit.fi.
 akauntu.fi.
 akaup.fi.
 akauppa.fi.
@@ -13188,6 +13187,7 @@ alka.fi.
 alkaa.fi.
 alkaatapahtua.fi.
 alkabello.fi.
+alkahel.fi.
 alkalde.fi.
 alkali.fi.
 alkallergy.fi.
@@ -17330,7 +17330,6 @@ annemaatti.fi.
 annemajsbeauty.fi.
 annemaki.fi.
 annemalin.fi.
-annemari.fi.
 annemariahonen.fi.
 annemarigrann.fi.
 annemarikivimaki.fi.
@@ -19015,7 +19014,6 @@ appassimento.fi.
 appaudit.fi.
 appbenqi.fi.
 appcom.fi.
-appconnect.fi.
 appdata.fi.
 appdetex.fi.
 appdynamics.fi.
@@ -19359,7 +19357,6 @@ apteekkiai.fi.
 apteekkiakatemia.fi.
 apteekkialanosasto.fi.
 apteekkiapotek.fi.
-apteekkiappi.fi.
 apteekkiapu.fi.
 apteekkiasema.fi.
 apteekkiasia.fi.
@@ -19483,7 +19480,6 @@ apteekkitalo.fi.
 apteekkitampere.fi.
 apteekkitampereentie.fi.
 apteekkitarvikkeet.fi.
-apteekkitaskussa.fi.
 apteekkitavastila.fi.
 apteekkitaxi.fi.
 apteekkiterveys.fi.
@@ -21095,7 +21091,6 @@ areduc.fi.
 areelo.fi.
 areena.fi.
 areena24.fi.
-areenaaitio.fi.
 areenacafe.fi.
 areenafysio.fi.
 areenakirppis.fi.
@@ -21522,7 +21517,6 @@ arjenaskareet.fi.
 arjenaskel.fi.
 arjenaskeleet.fi.
 arjenaurinko.fi.
-arjenavaimet.fi.
 arjenavuksi.fi.
 arjenavustaja.fi.
 arjenavustajat.fi.
@@ -21858,6 +21852,7 @@ arkisahkotiimi.fi.
 arkisali.fi.
 arkisari.fi.
 arkiset.fi.
+arkiseuranta.fi.
 arkisin.fi.
 arkisoftware.fi.
 arkisoppa.fi.
@@ -28096,6 +28091,7 @@ aurealis.fi.
 aurealiscare.fi.
 aurealisquest.fi.
 aurealisresort.fi.
+aureality.fi.
 aurealkv.fi.
 aureanis.fi.
 aureaniscare.fi.
@@ -31067,6 +31063,7 @@ autoworkshayry.fi.
 autoworld.fi.
 autox.fi.
 autoxport.fi.
+autoxpress.fi.
 autoydin.fi.
 autoyhteiso.fi.
 autoyhtyma.fi.
@@ -31905,7 +31902,6 @@ aviacollege.fi.
 aviacus.fi.
 aviada.fi.
 aviadalkv.fi.
-aviadatrade.fi.
 aviadesign.fi.
 aviador.fi.
 aviadormedia.fi.
@@ -34270,6 +34266,7 @@ barbak.fi.
 barbarella.fi.
 barbarian.fi.
 barbariangym.fi.
+barbarkuljetus.fi.
 barbarossa.fi.
 barbecksu.fi.
 barbecue.fi.
@@ -42024,7 +42021,6 @@ bondhus.fi.
 bondi.fi.
 bondify.fi.
 bondimk.fi.
-bondingbot.fi.
 bondingkey.fi.
 bondingscore.fi.
 bondingway.fi.
@@ -42313,7 +42309,6 @@ bookart.fi.
 bookassist.fi.
 bookataxi.fi.
 bookato.fi.
-bookazine.fi.
 bookbankers.fi.
 bookbeat.fi.
 bookbeauty.fi.
@@ -42852,6 +42847,7 @@ bosesuomi.fi.
 bosetlex.fi.
 bosgard.fi.
 bosh.fi.
+bosi.fi.
 bosk.fi.
 boska.fi.
 boskalis.fi.
@@ -44158,6 +44154,7 @@ bright-idea.fi.
 bright.fi.
 brightanalytics.fi.
 brightberry.fi.
+brightbid.fi.
 brightblue.fi.
 brightbox.fi.
 brightboy.fi.
@@ -45580,6 +45577,7 @@ business247.fi.
 business4business.fi.
 businessaamu.fi.
 businessaanekoski.fi.
+businessaccessfinland.fi.
 businessaccessindia.fi.
 businessaddress.fi.
 businessanalytics.fi.
@@ -48068,6 +48066,7 @@ car.fi.
 car2gether.fi.
 car2go.fi.
 car2service.fi.
+car4sale.fi.
 car4you.fi.
 car5.fi.
 cara.fi.
@@ -49489,6 +49488,7 @@ caswia.fi.
 casyno.fi.
 cat-avesco.fi.
 cat.fi.
+cata-holding.fi.
 catacademy.fi.
 cataccount.fi.
 catacloud.fi.
@@ -50655,6 +50655,7 @@ cffa.fi.
 cfhotel.fi.
 cfhuntti.fi.
 cfi.fi.
+cfib.fi.
 cfiber.fi.
 cfiberhanko.fi.
 cfinance.fi.
@@ -51069,6 +51070,7 @@ chatime.fi.
 chatitback.fi.
 chatkeke.fi.
 chatlaakari.fi.
+chatlaakarit.fi.
 chatmedia.fi.
 chatnova.fi.
 chatnow.fi.
@@ -51347,7 +51349,6 @@ chiadegracia.fi.
 chiafarm.fi.
 chianti.fi.
 chiara.fi.
-chiarafirenze.fi.
 chiarisyringo.fi.
 chibicon.fi.
 chic.fi.
@@ -51755,6 +51756,7 @@ chronedo.fi.
 chronicly.fi.
 chrono24.fi.
 chronoflex.fi.
+chronopad.fi.
 chroonoo.fi.
 chrysal.fi.
 chrysler.fi.
@@ -52038,6 +52040,7 @@ cipher-wins.fi.
 cipherix.fi.
 cipherpunks.fi.
 cipherwinscasinos.fi.
+ciphr.fi.
 cipite.fi.
 cipralex.fi.
 cipramil.fi.
@@ -52858,7 +52861,11 @@ claytonfinland.fi.
 clazz.fi.
 clb.fi.
 clbjewelry.fi.
+clc-elementti.fi.
+clc-suoja.fi.
 clc.fi.
+clcelementti.fi.
+clcsuoja.fi.
 cld.fi.
 cldn.fi.
 cldn182.fi.
@@ -53321,7 +53328,6 @@ clinicflow.fi.
 clinicforma.fi.
 clinichem.fi.
 clinicmima.fi.
-clinicninacamilla.fi.
 clinicruusu.fi.
 clinicsignature.fi.
 clinicuniq.fi.
@@ -53653,6 +53659,7 @@ clubfury.fi.
 clubglamuse.fi.
 clubherrala.fi.
 clubhouse.fi.
+clubhouseburgers.fi.
 clubhuuma.fi.
 clubi.fi.
 clubkahila.fi.
@@ -56449,7 +56456,6 @@ corecommunications.fi.
 corecompany.fi.
 corecon.fi.
 coreconnection.fi.
-coreconsulting.fi.
 corecontrol.fi.
 coredesign.fi.
 coredesignagency.fi.
@@ -57399,6 +57405,7 @@ crazyroadwalls.fi.
 crazyropelady.fi.
 crazyservices.fi.
 crazyshake.fi.
+crazyshop.fi.
 crazystation.fi.
 crazytime1.fi.
 crazytimee.fi.
@@ -60405,6 +60412,7 @@ datanoste.fi.
 datanov.fi.
 datanova.fi.
 datanovacare.fi.
+datanpalautus.fi.
 datantti.fi.
 datanyt.fi.
 dataoffice.fi.
@@ -60949,7 +60957,6 @@ dds-int.fi.
 ddsry.fi.
 ddsshh.fi.
 ddstep.fi.
-ddswireless.fi.
 ddt.fi.
 ddtcommunications.fi.
 ddtech.fi.
@@ -61878,7 +61885,6 @@ delmont.fi.
 delmonta.fi.
 delmonte.fi.
 delmontegold.fi.
-delningsekonomiinfo.fi.
 delo.fi.
 delock.fi.
 deloitte.fi.
@@ -62623,7 +62629,6 @@ designhill.fi.
 designhillcafe.fi.
 designhillfood.fi.
 designhostel.fi.
-designhotelfinland.fi.
 designhotelidoli.fi.
 designhotellevi.fi.
 designhouse.fi.
@@ -66611,6 +66616,7 @@ dogj.fi.
 dogkit.fi.
 dogleg.fi.
 doglegstore.fi.
+dogletics.fi.
 dogma.fi.
 dogman.fi.
 dogmancare.fi.
@@ -67803,7 +67809,6 @@ dreamstime.fi.
 dreamstream.fi.
 dreamstudios.fi.
 dreamtaksi.fi.
-dreamtalot.fi.
 dreamteam-international.fi.
 dreamteam.fi.
 dreamteamah.fi.
@@ -68137,7 +68142,6 @@ dronepalvelut.fi.
 dronepartners.fi.
 dronepesu.fi.
 dronepesut.fi.
-dronepilot.fi.
 dronepower.fi.
 dronepro.fi.
 dronepuhdistus.fi.
@@ -72821,6 +72825,7 @@ eijarii.fi.
 eijasgarden.fi.
 eijasinikka.fi.
 eijatkoon.fi.
+eijautriainen.fi.
 eijavesterinen.fi.
 eijawellman.fi.
 eijonoa.fi.
@@ -75130,6 +75135,7 @@ elexir.fi.
 elexirpharma.fi.
 elexive.fi.
 elexpurkuoy.fi.
+eleyhawk.fi.
 elf-nannies.fi.
 elf.fi.
 elfa-distrelec.fi.
@@ -79183,6 +79189,7 @@ ep-paini.fi.
 ep-putkarit.fi.
 ep-puunkaato.fi.
 ep-puutarhaseura.fi.
+ep-rakennus.fi.
 ep-rakennuskonsultointi.fi.
 ep-saneeraus.fi.
 ep-solutions.fi.
@@ -80838,6 +80845,7 @@ erotiikanaika.fi.
 erotiikanherkkukauppa.fi.
 erotiikkakauppa.fi.
 erotiikkaliike.fi.
+erotiikkamessut.fi.
 erotika.fi.
 erotiklinjen.fi.
 erottaja15.fi.
@@ -82175,6 +82183,7 @@ essie.fi.
 essiem.fi.
 essiephotography.fi.
 essierkkila.fi.
+essihairspa.fi.
 essihamalainenfitness.fi.
 essihintikka.fi.
 essijaninarissanen.fi.
@@ -82339,7 +82348,6 @@ esteticcare.fi.
 esteticclinic.fi.
 esteticline.fi.
 estetico.fi.
-esteticsurgery.fi.
 estetiikka.fi.
 estetiikkaklinikka.fi.
 estetiikkamansurow.fi.
@@ -84675,6 +84683,7 @@ evergreen-tyres.fi.
 evergreen.fi.
 evergreencap.fi.
 evergreencapital.fi.
+evergreendestinations.fi.
 evergreenfinland.fi.
 evergreengarden.fi.
 evergreenmobility.fi.
@@ -85257,7 +85266,6 @@ exator.fi.
 exaudio.fi.
 exbet.fi.
 exbil.fi.
-exc-parts.fi.
 exc.fi.
 excalibur-tuni.fi.
 excalibur.fi.
@@ -88159,6 +88167,7 @@ fellowbank.fi.
 fellowbanker.fi.
 fellowcompany.fi.
 fellowes.fi.
+fellowetours.fi.
 fellowfinance.fi.
 fellowmind.fi.
 fellowmindcloud.fi.
@@ -90379,7 +90388,6 @@ fincumetgroup.fi.
 fincumetrealestate.fi.
 fincumetrent.fi.
 finda.fi.
-findable.fi.
 findais.fi.
 findalawyer.fi.
 findanattorney.fi.
@@ -90632,6 +90640,7 @@ finestpodcast.fi.
 finestrawindows.fi.
 finestrock.fi.
 finestsounds.fi.
+fineststage.fi.
 finesttechnologies.fi.
 finesttilioy.fi.
 finesttrading.fi.
@@ -91286,6 +91295,7 @@ finnairtechnicalservices.fi.
 finnaita.fi.
 finnakari.fi.
 finnakirppis.fi.
+finnald.fi.
 finnali.fi.
 finnalumni.fi.
 finnamkindergarten.fi.
@@ -92330,7 +92340,6 @@ finocean.fi.
 finod.fi.
 finoffshore.fi.
 finoil.fi.
-finok.fi.
 finoka.fi.
 finola.fi.
 finolo.fi.
@@ -94022,7 +94031,6 @@ flavourshop.fi.
 flavoursolutions.fi.
 flawless.fi.
 flawlessbeauty.fi.
-flawlessfinishingtouch.fi.
 flawsome.fi.
 flax.fi.
 flaxcasino.fi.
@@ -95091,6 +95099,7 @@ fmclaskentapalvelut.fi.
 fmclogistics.fi.
 fmco.fi.
 fmcpro.fi.
+fmcustom.fi.
 fme.fi.
 fmg.fi.
 fmgdefence.fi.
@@ -95596,7 +95605,6 @@ foodback.fi.
 foodbar.fi.
 foodbox.fi.
 foodboxi.fi.
-foodboxonline.fi.
 foodbrands.fi.
 foodbroker.fi.
 foodbuy.fi.
@@ -95650,6 +95658,7 @@ foodidea.fi.
 foodie.fi.
 foodiemasterclub.fi.
 foodiesuomi.fi.
+foodiksi.fi.
 foodindustry.fi.
 foodindustryexpo.fi.
 foodindustryfair.fi.
@@ -100211,6 +100220,7 @@ fysioterapiapaimio.fi.
 fysioterapiapalvelu.fi.
 fysioterapiapalveluriittaniemi.fi.
 fysioterapiapalvelut.fi.
+fysioterapiapalvelutpeltola.fi.
 fysioterapiapirkkala.fi.
 fysioterapiapirkkohonkonen.fi.
 fysioterapiapiste.fi.
@@ -100853,6 +100863,7 @@ gamezone.fi.
 gamezz.fi.
 gamga.fi.
 gamgee.fi.
+gami.fi.
 gamifant.fi.
 gamificationlab.fi.
 gaming.fi.
@@ -102300,6 +102311,7 @@ germancongregation.fi.
 germanembassy.fi.
 germaninstitute.fi.
 germanwings.fi.
+germens.fi.
 gern.fi.
 gernetic.fi.
 gernhuolto.fi.
@@ -111252,6 +111264,7 @@ hankiracegraphics.fi.
 hankirak.fi.
 hankiralli.fi.
 hankisahkoa.fi.
+hankisiivous.fi.
 hankisolutions.fi.
 hankistickers.fi.
 hankitatuointi.fi.
@@ -111922,6 +111935,7 @@ happycharter.fi.
 happyclean.fi.
 happycleaners.fi.
 happycoding.fi.
+happycoms.fi.
 happycookies.fi.
 happycreative.fi.
 happycustomercompany.fi.
@@ -118000,6 +118014,7 @@ helyn.fi.
 helyri.fi.
 helytjahopiat.fi.
 hem.fi.
+hem3pl.fi.
 hemaaskel.fi.
 hemaco.fi.
 hemacon.fi.
@@ -118425,6 +118440,7 @@ henkivakuutukset.fi.
 henkivakuutus.fi.
 henkivakuutuskuntoon.fi.
 henkivalittaja.fi.
+henkivartijaliitto.fi.
 henkkahelsinki.fi.
 henkkaplan.fi.
 henkkaremes.fi.
@@ -118697,7 +118713,6 @@ heppaco.fi.
 heppahamppu.fi.
 heppahetket.fi.
 heppahuoltojohis.fi.
-heppalandia.fi.
 heppanen.fi.
 heppani.fi.
 heppasepat.fi.
@@ -120034,6 +120049,7 @@ hi-tekno.fi.
 hi-u.fi.
 hi-vision.fi.
 hi.fi.
+hi3.fi.
 hi5arena.fi.
 hi5bikes.fi.
 hi5padel.fi.
@@ -124248,6 +124264,7 @@ hoitohaalari.fi.
 hoitohaka.fi.
 hoitohaku.fi.
 hoitohelmi.fi.
+hoitohetkesi.fi.
 hoitohetki.fi.
 hoitohuone.fi.
 hoitohuone32.fi.
@@ -128898,7 +128915,6 @@ hummeldalinvest.fi.
 hummelholmen.fi.
 hummeri.fi.
 hummeripojat.fi.
-hummiajuttuja.fi.
 humminbird.fi.
 hummingbird.fi.
 hummsales.fi.
@@ -129973,7 +129989,6 @@ huubro.fi.
 huubtri.fi.
 huubwear.fi.
 huuda.fi.
-huudaautolle.fi.
 huudaheti.fi.
 huudakoti.fi.
 huudan.fi.
@@ -131904,6 +131919,7 @@ hyvinvointialuonnosta.fi.
 hyvinvointianalyysi.fi.
 hyvinvointiannevarten.fi.
 hyvinvointiannukka.fi.
+hyvinvointiapalvelut.fi.
 hyvinvointiapellavasta.fi.
 hyvinvointiapteekki.fi.
 hyvinvointiarakentamassa.fi.
@@ -131986,6 +132002,7 @@ hyvinvointikurssit.fi.
 hyvinvointikysely.fi.
 hyvinvointila.fi.
 hyvinvointilahde.fi.
+hyvinvointilahete.fi.
 hyvinvointilahetit.fi.
 hyvinvointileppanen.fi.
 hyvinvointiliikekastehelmi.fi.
@@ -132014,7 +132031,6 @@ hyvinvointipalvelulahde.fi.
 hyvinvointipalvelurento.fi.
 hyvinvointipalvelurevivo.fi.
 hyvinvointipalvelusade.fi.
-hyvinvointipalvelut-at.fi.
 hyvinvointipalvelutanutolppi.fi.
 hyvinvointipalvelutdiar.fi.
 hyvinvointipalveluthavu.fi.
@@ -132084,7 +132100,6 @@ hyvinvointityopaikalla.fi.
 hyvinvointityyni.fi.
 hyvinvointivaalit.fi.
 hyvinvointivaara.fi.
-hyvinvointivaikuttajat.fi.
 hyvinvointivaje.fi.
 hyvinvointivalkama.fi.
 hyvinvointivalmennukset.fi.
@@ -133290,9 +133305,6 @@ idlaan.fi.
 idle.fi.
 idlehands.fi.
 idles.fi.
-idlis.fi.
-idlisbuy.fi.
-idlispay.fi.
 idlounge.fi.
 idm.fi.
 idman-vilen.fi.
@@ -134218,6 +134230,7 @@ iippari.fi.
 iipponen.fi.
 iiptvsuomi.fi.
 iipuu.fi.
+iir.fi.
 iira.fi.
 iiraexplores.fi.
 iiratiitta.fi.
@@ -136728,7 +136741,6 @@ immerse.fi.
 immersiaevents.fi.
 immersibox.fi.
 immersimu.fi.
-immersive.fi.
 immersiveart.fi.
 immersivedesign.fi.
 immersivehub.fi.
@@ -138208,6 +138220,7 @@ inkcartel.fi.
 inkchoice.fi.
 inkclub.fi.
 inkd-studio.fi.
+inked.fi.
 inkere.fi.
 inkerenkartano.fi.
 inkeriemilie.fi.
@@ -143787,6 +143800,7 @@ jaaheimo.fi.
 jaahonka.fi.
 jaahovi.fi.
 jaahy.fi.
+jaahylla.fi.
 jaajo.fi.
 jaakaapilla.fi.
 jaakaapin-suodatin.fi.
@@ -143795,7 +143809,6 @@ jaakaappi.fi.
 jaakarhu.fi.
 jaakarhunrakennuspalveluoy.fi.
 jaakarhut.fi.
-jaakari.fi.
 jaakaritykistonkilta.fi.
 jaakausi.fi.
 jaaker.fi.
@@ -154550,6 +154563,7 @@ juomaopas.fi.
 juomaoutlet.fi.
 juomapaikka.fi.
 juomapakkaus.fi.
+juomapankki.fi.
 juomaposti.fi.
 juomapullo.fi.
 juomapulloni.fi.
@@ -155293,7 +155307,6 @@ juuvinmaki.fi.
 juuwell.fi.
 juva.fi.
 juvainvest.fi.
-juvakas.fi.
 juvakebabpizzeria.fi.
 juvala.fi.
 juvalaajentaa.fi.
@@ -157146,6 +157159,7 @@ kaffikappin.fi.
 kaffila.fi.
 kaffilabokvillan.fi.
 kaffilahelina.fi.
+kaffogram.fi.
 kafi.fi.
 kafigolf.fi.
 kafka-confluent.fi.
@@ -159228,6 +159242,7 @@ kalastajanne.fi.
 kalastajanopas.fi.
 kalastajanoptikko.fi.
 kalastajanpaivakirja.fi.
+kalastajanpolku.fi.
 kalastajanradio.fi.
 kalastajanverkkokauppa.fi.
 kalastajat.fi.
@@ -159696,6 +159711,7 @@ kallevig.fi.
 kalliainen.fi.
 kallialanpesula.fi.
 kallialanpesulapalvelut.fi.
+kallialanrakennus.fi.
 kalligrafiaana.fi.
 kalligrafiabloom.fi.
 kalligrafiastudio.fi.
@@ -164077,6 +164093,7 @@ kasivalaisimet.fi.
 kasivarrenkuljetus.fi.
 kasiysi.fi.
 kaska.fi.
+kaskaad.fi.
 kaskaadi.fi.
 kaskade.fi.
 kaskadi.fi.
@@ -164405,7 +164422,6 @@ kasvatuskalenteri.fi.
 kasvatuskumppanit.fi.
 kasvatuspalvelut.fi.
 kasvatustarvike.fi.
-kasvatustieteenpaivat2024.fi.
 kasvatustyolahti.fi.
 kasvaurheilijaksi.fi.
 kasvavakukoistus.fi.
@@ -164536,6 +164552,9 @@ kasvucrm.fi.
 kasvudigital.fi.
 kasvuenergia.fi.
 kasvuesedu.fi.
+kasvufestari.fi.
+kasvufestarit.fi.
+kasvufestivaali.fi.
 kasvufoorumi.fi.
 kasvugroup.fi.
 kasvugrowthlab.fi.
@@ -165174,7 +165193,6 @@ katomua.fi.
 katon-maalaus.fi.
 katonhuolto.fi.
 katoni.fi.
-katonkorjaus.fi.
 katonkorjaushelsinki.fi.
 katonmaalaus.fi.
 katonmaalausespoo.fi.
@@ -165522,8 +165540,6 @@ kattokomppania.fi.
 kattokonsultointi.fi.
 kattokonsultti.fi.
 kattokorjaamo.fi.
-kattokorjaukset.fi.
-kattokorjaus.fi.
 kattokorko.fi.
 kattokotelo.fi.
 kattokulma.fi.
@@ -165631,7 +165647,6 @@ kattoremonttilempaala.fi.
 kattoremonttimikkeli.fi.
 kattoremonttinokia.fi.
 kattoremonttioulu.fi.
-kattoremonttipalvelu.fi.
 kattoremonttipirkanmaa.fi.
 kattoremonttipirkkala.fi.
 kattoremonttipisa.fi.
@@ -165950,6 +165965,7 @@ kaukjarvenkyla.fi.
 kaukjarvenvesihuolto.fi.
 kaukjarvi.fi.
 kaukkari.fi.
+kauklafarms.fi.
 kauklahdenhammaslaakarit.fi.
 kauklahdenkappeli.fi.
 kauklahdenkukka.fi.
@@ -166610,7 +166626,6 @@ kaunisaiti.fi.
 kaunisajatus.fi.
 kaunisaskel.fi.
 kaunisaurora.fi.
-kaunisbianca.fi.
 kaunisbisnes.fi.
 kauniscoto.fi.
 kaunisgardenia.fi.
@@ -168146,6 +168161,7 @@ kehowellness.fi.
 kehoyhteys.fi.
 kehoyhteysverkossa.fi.
 kehozeni.fi.
+kehpa.fi.
 kehraajansaie.fi.
 kehraamochristina.fi.
 kehraamokustannus.fi.
@@ -168533,6 +168549,7 @@ keittiopaja.fi.
 keittiopaku.fi.
 keittiopiste.fi.
 keittioplus.fi.
+keittiopolku.fi.
 keittioporssi.fi.
 keittioportaali.fi.
 keittiopro.fi.
@@ -168577,6 +168594,7 @@ keittomiehet.fi.
 keittonaattori.fi.
 keittoni.fi.
 keittoo.fi.
+keittopolku.fi.
 keittotaiteilua.fi.
 keitu.fi.
 keiturinsote.fi.
@@ -171291,6 +171309,7 @@ kevyemmineteenpain.fi.
 kevyempielama.fi.
 kevyempiolo.fi.
 kevyesti.fi.
+kevyestibytaika.fi.
 kevyestiraskaana.fi.
 kevyestitoissa.fi.
 kevyet.fi.
@@ -172055,6 +172074,7 @@ kiekkooulu.fi.
 kiekkopaiva.fi.
 kiekkoparkki.fi.
 kiekkopohjalainen.fi.
+kiekkopomo.fi.
 kiekkopussit.fi.
 kiekkoradio.fi.
 kiekkoseppa.fi.
@@ -173504,7 +173524,6 @@ kilpailutapiirrosvideo.fi.
 kilpailutapuhelinliittyma.fi.
 kilpailutarahdit.fi.
 kilpailutaremontit.fi.
-kilpailutaremontti.fi.
 kilpailutasahkosopimus.fi.
 kilpailutaselitysvideo.fi.
 kilpailutasiivous.fi.
@@ -180820,6 +180839,7 @@ konehuoltoleino.fi.
 konehuoltolindqvist.fi.
 konehuoltolkemppinen.fi.
 konehuoltomarttila.fi.
+konehuoltomuhonen.fi.
 konehuoltonorja.fi.
 konehuoltoon.fi.
 konehuoltopiilonen.fi.
@@ -183860,6 +183880,7 @@ koskiniemenpuu.fi.
 koskinisannointi.fi.
 koskiniva.fi.
 koskinkantojyrsin.fi.
+koskinkuntokulma.fi.
 koskinrengaspiste.fi.
 koskinyo.fi.
 koskio.fi.
@@ -188591,6 +188612,7 @@ kuhmonyrittajanaiset.fi.
 kuhmonyrittajat.fi.
 kuhmopizzeria.fi.
 kuhmopremiumlog.fi.
+kuhmoshield.fi.
 kuhmotalo.fi.
 kuhmowinter.fi.
 kuhmoyhtio.fi.
@@ -189775,7 +189797,6 @@ kuljetusmakivaara.fi.
 kuljetusmannelin.fi.
 kuljetusmannertie.fi.
 kuljetusmarjakangas.fi.
-kuljetusmarkokauppinen.fi.
 kuljetusmarkooksanen.fi.
 kuljetusmartemaa.fi.
 kuljetusmartikainen.fi.
@@ -190281,6 +190302,7 @@ kultad.fi.
 kultadeal.fi.
 kultaeeva.fi.
 kultaexpress.fi.
+kultagramma.fi.
 kultagrilli.fi.
 kultahaka.fi.
 kultahehku.fi.
@@ -190345,6 +190367,7 @@ kultaisetvuodet.fi.
 kultaisiasisustusunelmia.fi.
 kultaisimmat.fi.
 kultajahopea.fi.
+kultajahopeamailma.fi.
 kultajahopeaovelta.fi.
 kultajahopeapaja.fi.
 kultajakelloliike.fi.
@@ -191871,7 +191894,6 @@ kuntoutusalanasiantuntijat.fi.
 kuntoutusasema.fi.
 kuntoutusasemakompassi.fi.
 kuntoutuscoxa.fi.
-kuntoutush2h.fi.
 kuntoutushaku.fi.
 kuntoutushirvonen.fi.
 kuntoutusimperiumi.fi.
@@ -192716,6 +192738,7 @@ kurd.fi.
 kurdiliitto.fi.
 kurditalo.fi.
 kure.fi.
+kurecoaching.fi.
 kureeri.fi.
 kurejoenms.fi.
 kurenkoski.fi.
@@ -194988,6 +195011,7 @@ kylonoy.fi.
 kylppari.fi.
 kylpparieskelinen.fi.
 kylpparimestarit.fi.
+kylpparipolku.fi.
 kylppariremontti.fi.
 kylppariremppa.fi.
 kylpparit.fi.
@@ -196299,6 +196323,7 @@ laakkone.fi.
 laakkonen-yhtiot.fi.
 laakkonen.fi.
 laakkonenkapital.fi.
+laakkonentenant.fi.
 laakkonenyhtiot.fi.
 laakkoset.fi.
 laakso.fi.
@@ -198269,7 +198294,6 @@ laihdutusklinikka.fi.
 laihdutuslaakari.fi.
 laihdutuslaakarit.fi.
 laihdutuslaake.fi.
-laihdutuslaskuri.fi.
 laihdutusleikkaukset.fi.
 laihdutusleikkaus.fi.
 laihdutusruokavalio.fi.
@@ -198413,7 +198437,6 @@ lainakulma.fi.
 lainakuningas.fi.
 lainalaatikko.fi.
 lainalaite.fi.
-lainalaitos.fi.
 lainalapio.fi.
 lainalasku.fi.
 lainalaskuri1.fi.
@@ -198614,6 +198637,7 @@ laitakarinkala.fi.
 laitakarinmerihelmi.fi.
 laitakarinmessi.fi.
 laitakarinsatama.fi.
+laitakariresort.fi.
 laitakaupunginorkesteri.fi.
 laitakaupunki.fi.
 laitakaupunkikutsuu.fi.
@@ -202466,6 +202490,7 @@ lasersport.fi.
 lasersteel.fi.
 laserstore.fi.
 laserstore24.fi.
+laserstudio.fi.
 lasertagfinland.fi.
 lasertarvikkeet.fi.
 lasertec.fi.
@@ -205085,7 +205110,6 @@ leanmarkkinointi.fi.
 leanme.fi.
 leanmec.fi.
 leanmekano.fi.
-leanmentori.fi.
 leanmycity.fi.
 leanpartners.fi.
 leanplast.fi.
@@ -205702,6 +205726,7 @@ legalwise.fi.
 legalzoom.fi.
 legami.fi.
 leganttisisustus.fi.
+legard.fi.
 legatise.fi.
 legatize.fi.
 legato.fi.
@@ -209128,6 +209153,7 @@ lifesciencenordicnews.fi.
 lifescienceportal.fi.
 lifescienceportalen.fi.
 lifesciencescandinavia.fi.
+lifeseeds.fi.
 lifeskills.fi.
 lifesoul.fi.
 lifesportclub.fi.
@@ -212559,6 +212585,7 @@ liwigo.fi.
 liwit.fi.
 liwlig.fi.
 liwre.fi.
+lixa.fi.
 lixiana.fi.
 lixil.fi.
 lixpro.fi.
@@ -212821,6 +212848,7 @@ llll.fi.
 llm-finland.fi.
 llm.fi.
 llmarketing.fi.
+llmcommerce.fi.
 llmechatronics.fi.
 llmfactory.fi.
 llmops.fi.
@@ -215822,6 +215850,7 @@ loviisanlaivasilta.fi.
 loviisanlampo.fi.
 loviisanleka.fi.
 loviisanlukko.fi.
+loviisanluonnonhunaja.fi.
 loviisanmuuttolaatikot.fi.
 loviisanosteopatia.fi.
 loviisanpesula.fi.
@@ -216907,6 +216936,7 @@ lukanurmi.fi.
 lukarauhala.fi.
 lukary.fi.
 lukas.fi.
+lukata.fi.
 luke-dt.fi.
 luke.fi.
 lukemalasku.fi.
@@ -217477,7 +217507,6 @@ lumimari.fi.
 lumimarketing.fi.
 lumimetsa.fi.
 lumimiehet.fi.
-lumimiespalvelu.fi.
 lumimimosa.fi.
 lumimo.fi.
 lumimosa.fi.
@@ -219039,7 +219068,6 @@ luovaillen.fi.
 luovailo.fi.
 luovain.fi.
 luovajarjestys.fi.
-luovakaiverrus.fi.
 luovakasvu.fi.
 luovake.fi.
 luovakeidas.fi.
@@ -219353,6 +219381,7 @@ lustful.fi.
 lustig.fi.
 lustinn.fi.
 lustiteatteri.fi.
+lustlab.fi.
 lustlabwellness.fi.
 lustly.fi.
 lusto.fi.
@@ -219366,6 +219395,7 @@ lut-tuotantotalous.fi.
 lut-universities.fi.
 lut-yliopisto.fi.
 lut.fi.
+lutai.fi.
 lutakko.fi.
 lutakkoravintola.fi.
 lutakonasukkaat.fi.
@@ -219525,6 +219555,7 @@ luvata.fi.
 luvatjavalvonta.fi.
 luvatkunnossa.fi.
 luvattumaa.fi.
+luvby.fi.
 luved.fi.
 luvi-siirto.fi.
 luvi.fi.
@@ -220571,7 +220602,6 @@ lvivilen.fi.
 lvivirma.fi.
 lvivirpinen.fi.
 lvivisio.fi.
-lvivske.fi.
 lvivuokkovaara.fi.
 lviwabek.fi.
 lviwatec.fi.
@@ -224509,7 +224539,6 @@ majoitusta.fi.
 majoitustampere.fi.
 majoitustuomiranta.fi.
 majoitusvaala.fi.
-majoitusvaasa.fi.
 majoitusvida.fi.
 majoitusvirrat.fi.
 majoituswanhapankki.fi.
@@ -225636,6 +225665,7 @@ mamba.fi.
 mambas.fi.
 mambo.fi.
 mambomedia.fi.
+mamconsulting.fi.
 mame.fi.
 mamec.fi.
 mamella.fi.
@@ -225845,6 +225875,7 @@ mandelbaerli.fi.
 mandelli.fi.
 mandembarbershop.fi.
 manders.fi.
+mandevillabeauty.fi.
 mandg.fi.
 mandgprudential.fi.
 mandia.fi.
@@ -225954,7 +225985,6 @@ manifestodesign.fi.
 manifestoinninavaimet.fi.
 manifestum.fi.
 manifold.fi.
-maniglo.fi.
 manijahti.fi.
 manikiwa.fi.
 manikyyri.fi.
@@ -226549,6 +226579,7 @@ maoy.fi.
 map-google.fi.
 map-up-p2x.fi.
 mapa.fi.
+mapache.fi.
 mapano.fi.
 mapd.fi.
 mape-plastics.fi.
@@ -230281,6 +230312,7 @@ maverickpartners.fi.
 maverickretail.fi.
 mavericks.fi.
 mavericksocial.fi.
+mavericksolutions.fi.
 maverickway.fi.
 mavero.fi.
 maveron.fi.
@@ -230415,6 +230447,7 @@ maximal.fi.
 maximapaints.fi.
 maximapizza.fi.
 maximar.fi.
+maximarket.fi.
 maximator-hydrogen.fi.
 maxime.fi.
 maximi.fi.
@@ -232990,6 +233023,7 @@ meku.fi.
 mekuljetamme.fi.
 mekumppanit.fi.
 mekutti.fi.
+mekvion.fi.
 mel-bet.fi.
 mel-met.fi.
 mel-rent.fi.
@@ -234500,7 +234534,6 @@ merkkaamo.fi.
 merkkaava.fi.
 merkkana.fi.
 merkkari-wp.fi.
-merkkari.fi.
 merkkarit.fi.
 merkkaus.fi.
 merkkausmestari.fi.
@@ -235861,6 +235894,7 @@ metsalinna.fi.
 metsalinnankartano.fi.
 metsalkv.fi.
 metsalla.fi.
+metsaloyly.fi.
 metsalumo.fi.
 metsaluonnonhoito.fi.
 metsaluonto.fi.
@@ -239285,6 +239319,7 @@ mindmax.fi.
 mindmech.fi.
 mindmedi.fi.
 mindmethod.fi.
+mindmill.fi.
 mindmind.fi.
 mindmindcoaching.fi.
 mindmine.fi.
@@ -240342,6 +240377,7 @@ mirakasslin.fi.
 mirakoo.fi.
 miralaastit.fi.
 miralaitinen.fi.
+miralina.fi.
 miralle.fi.
 miraluoti.fi.
 miramaisesti.fi.
@@ -241490,7 +241526,6 @@ mksaatio.fi.
 mksadvisor.fi.
 mksafety.fi.
 mksahko.fi.
-mksairaanhoitopalvelu.fi.
 mksautobusiness.fi.
 mkselect.fi.
 mksevents.fi.
@@ -242643,6 +242678,7 @@ moemoe-casino.fi.
 moemoecasino-fi.fi.
 moemoekasino.fi.
 moerie.fi.
+moes.fi.
 moet-hennessy.fi.
 moeve.fi.
 moez.fi.
@@ -242702,6 +242738,7 @@ moijaset.fi.
 moikasino.fi.
 moikka.fi.
 moikkaplus.fi.
+moiku.fi.
 moilaki.fi.
 moilanenari.fi.
 moilanenoy.fi.
@@ -243420,6 +243457,7 @@ monipalvelumantynen.fi.
 monipalvelumarin.fi.
 monipalveluph.fi.
 monipalvelurannila.fi.
+monipalveluriihimaki.fi.
 monipalveluripatti.fi.
 monipalvelusara.fi.
 monipalvelusavolainen.fi.
@@ -243720,6 +243758,7 @@ montibit.fi.
 montin.fi.
 montindesign.fi.
 montinutra.fi.
+montiq.fi.
 montisera.fi.
 montly.fi.
 montmarte.fi.
@@ -243757,7 +243796,6 @@ monument.fi.
 monumentti.fi.
 monumentum.fi.
 monvietnam.fi.
-monyco.fi.
 monzamarketing.fi.
 monzo.fi.
 monzon.fi.
@@ -243772,6 +243810,7 @@ moocfinland.fi.
 moocs.fi.
 moocy.fi.
 mood.fi.
+mood911.fi.
 mooda.fi.
 moodbeauty.fi.
 moodby.fi.
@@ -246383,7 +246422,6 @@ mtr-isannointi.fi.
 mtr-tuotanto.fi.
 mtr.fi.
 mtracetech.fi.
-mtrading.fi.
 mtrakennusprojektit.fi.
 mtrdemo.fi.
 mtrexpress.fi.
@@ -246804,6 +246842,7 @@ muistot.fi.
 muistotaulu.fi.
 muistotilaisuus.fi.
 muistotilaisuustampere.fi.
+muistotilaisuustampereella.fi.
 muistotjatarinat.fi.
 muistotkartalla.fi.
 muistovalkea.fi.
@@ -247830,6 +247869,7 @@ murradev.fi.
 murrelektronik.fi.
 murrelektronikvas.fi.
 murren.fi.
+murrenmurkina.fi.
 murri.fi.
 murronry.fi.
 murrosareena.fi.
@@ -249438,7 +249478,6 @@ my-fairtrade.fi.
 my-fingrid.fi.
 my-flow.fi.
 my-garden.fi.
-my-head.fi.
 my-hermes.fi.
 my-homepage.fi.
 my-honor.fi.
@@ -249838,7 +249877,6 @@ myhappyhour.fi.
 myhappylogo.fi.
 myharvia.fi.
 myhat.fi.
-myhead.fi.
 myhealth.fi.
 myhealthstation.fi.
 myhealthstore.fi.
@@ -250852,6 +250890,7 @@ myyntikolmio.fi.
 myyntikone.fi.
 myyntikone247.fi.
 myyntikonfiguraattori.fi.
+myyntikonkarit.fi.
 myyntikonsepti.fi.
 myyntikonsultointi.fi.
 myyntikontti.fi.
@@ -253882,6 +253921,7 @@ nelimarkkasaatio.fi.
 nelimentti.fi.
 nelinvoimaa.fi.
 nelio.fi.
+nelioaly.fi.
 nelioconcepts.fi.
 neliofix.fi.
 neliohinta.fi.
@@ -253930,6 +253970,7 @@ neljaseinaa.fi.
 neljaseppaa.fi.
 neljaslinja.fi.
 neljasnainen.fi.
+neljasnaytos.fi.
 neljasnikama.fi.
 neljasseina.fi.
 neljaveikkoa.fi.
@@ -255681,7 +255722,6 @@ nety.fi.
 netyhdistys.fi.
 netzain.fi.
 netzaincompany.fi.
-netzen.fi.
 netzone.fi.
 neu.fi.
 neubau.fi.
@@ -257541,7 +257581,6 @@ nikorinta.fi.
 nikoro.fi.
 nikos.fi.
 nikoteca.fi.
-nikoteekki.fi.
 nikotiiniala.fi.
 nikotiinikauppa.fi.
 nikotiinikioski.fi.
@@ -259829,7 +259868,6 @@ nopsaremontti.fi.
 nopsarent.fi.
 nopsasiivous.fi.
 nopsasti.fi.
-nopsat.fi.
 nopsateltta.fi.
 nopsatkotisivut.fi.
 nopsaverkosto.fi.
@@ -260003,6 +260041,7 @@ nordcore.fi.
 nordcoreenergi.fi.
 nordcover.fi.
 nordcredit.fi.
+nordcura.fi.
 norddb.fi.
 nordddb.fi.
 nordddbhel.fi.
@@ -263483,6 +263522,7 @@ npgroup.fi.
 nph.fi.
 npharvest.fi.
 nphc2028.fi.
+nphimport.fi.
 npi.fi.
 npif.fi.
 npinterim.fi.
@@ -264702,6 +264742,7 @@ nurishh.fi.
 nurk.fi.
 nurkantakaa.fi.
 nurkanvaltaajat.fi.
+nurkat.fi.
 nurkkagym.fi.
 nurkkala.fi.
 nurkkalagroup.fi.
@@ -267927,6 +267968,7 @@ olek.fi.
 olekartalla.fi.
 olekaunis.fi.
 olekilpapurjehtija.fi.
+olekmakers.fi.
 oleksiauto.fi.
 olekuinerkki.fi.
 olekuinkotonasi.fi.
@@ -268935,7 +268977,6 @@ omaklinikka.fi.
 omakodit.fi.
 omakoira.fi.
 omakokous.fi.
-omakolo.fi.
 omakompassi.fi.
 omakon.fi.
 omakonsti.fi.
@@ -269785,7 +269826,6 @@ omk.fi.
 omknails.fi.
 omkoy.fi.
 omkp.fi.
-omlanding.fi.
 omleal.fi.
 omlet.fi.
 omlex.fi.
@@ -271907,7 +271947,6 @@ opettajantietopalvelu.fi.
 opettajat.fi.
 opettajatilmanrajoja.fi.
 opettajienlahetysliitto.fi.
-opettava.fi.
 opetu.fi.
 opetukset.fi.
 opetus.fi.
@@ -273914,7 +273953,6 @@ osakesaastotili.fi.
 osakesaastotilit.fi.
 osakesalkku.fi.
 osakesijoittaja.fi.
-osakesijoittajat.fi.
 osaketieto.fi.
 osaketietoa.fi.
 osaketili.fi.
@@ -276381,6 +276419,7 @@ outland.fi.
 outlaws.fi.
 outled.fi.
 outlet-auto.fi.
+outlet-moottorit.fi.
 outlet-nation.fi.
 outlet-tukku.fi.
 outlet.fi.
@@ -276540,7 +276579,6 @@ ov-tekniikka.fi.
 ov.fi.
 ov4.fi.
 ova.fi.
-ovacavator.fi.
 ovacon.fi.
 ovagroup.fi.
 ovako.fi.
@@ -279435,7 +279473,6 @@ palestine.fi.
 palestinecola.fi.
 palestinedrinks.fi.
 palet.fi.
-paleta.fi.
 paletalaiturit.fi.
 paletapuupakkaukset.fi.
 paletapuutuotteet.fi.
@@ -281274,6 +281311,7 @@ paraneminen.fi.
 paranemisenabc.fi.
 paranemisenavain.fi.
 paranemisia.fi.
+paranex.fi.
 parangelia.fi.
 paranix.fi.
 paranna.fi.
@@ -282361,6 +282399,7 @@ parotechgroup.fi.
 parousia.fi.
 parpadel.fi.
 parpe.fi.
+parpio.fi.
 parpola.fi.
 parppeinpirtti.fi.
 parppeinvaara.fi.
@@ -282792,7 +282831,6 @@ parturikampaamotitu.fi.
 parturikampaamotossu.fi.
 parturikampaamotuija.fi.
 parturikampaamotunne.fi.
-parturikampaamotupla.fi.
 parturikampaamouniikkikampavantaarekola.fi.
 parturikampaamousva.fi.
 parturikampaamovaloisa.fi.
@@ -283697,6 +283735,7 @@ paulailola.fi.
 paulaimmo.fi.
 paulaireene.fi.
 paulajakari.fi.
+paulajanhonen.fi.
 paulakallio.fi.
 paulakerola.fi.
 paulakirjavainen.fi.
@@ -285204,6 +285243,7 @@ pelikaanimatkat.fi.
 pelikaanimies.fi.
 pelikaaniristikot.fi.
 pelikaanit.fi.
+pelikaappi.fi.
 pelikahvilakurko.fi.
 pelikaista.fi.
 pelikamat.fi.
@@ -285733,7 +285773,6 @@ peltityokaustinen.fi.
 peltityokoivunen.fi.
 peltityokoljonen.fi.
 peltityolehtimaki.fi.
-peltityolindberg.fi.
 peltityonygren.fi.
 peltityosoini.fi.
 peltityot-heikkila.fi.
@@ -286952,6 +286991,7 @@ permatex.fi.
 permeter.fi.
 permira.fi.
 permisio.fi.
+permitrights.fi.
 pernaama.fi.
 pernajanlahti.fi.
 pernajanrakennus.fi.
@@ -287067,7 +287107,6 @@ personalmanager.fi.
 personalmentor.fi.
 personalnurse.fi.
 personalporten.fi.
-personalprotectiontrainer.fi.
 personalreality.fi.
 personalresults.fi.
 personalsolution.fi.
@@ -287749,7 +287788,6 @@ petgroup.fi.
 peth.fi.
 pethealthclub.fi.
 pethelp.fi.
-pethomer.fi.
 pethoodie.fi.
 pethotel.fi.
 peticare.fi.
@@ -288644,7 +288682,6 @@ photono.fi.
 photonordic.fi.
 photonorth.fi.
 photonow.fi.
-photonresearchgroup.fi.
 photonsports.fi.
 photoona.fi.
 photopea.fi.
@@ -289806,6 +289843,7 @@ pihafixi.fi.
 pihagolf.fi.
 pihagroup.fi.
 pihahaltia.fi.
+pihahaltijatar.fi.
 pihaharakka.fi.
 pihahelmi.fi.
 pihahessu.fi.
@@ -290436,7 +290474,6 @@ piipula.fi.
 piipulle.fi.
 piipunhatut.fi.
 piipunjuurella.fi.
-piipunpellitys.fi.
 piipussa.fi.
 piiput.fi.
 piiputkuntoon.fi.
@@ -294886,7 +294923,6 @@ pluskaikki.fi.
 pluskatsastus.fi.
 pluskattopalvelu.fi.
 pluskauppa.fi.
-pluskeittiot.fi.
 pluskiinteistot.fi.
 pluskirja.fi.
 pluslaina.fi.
@@ -294897,7 +294933,6 @@ plusliittyma.fi.
 plusliving.fi.
 pluslogistic.fi.
 plusluotto.fi.
-plusmaalauspalvelu.fi.
 plusmaito.fi.
 plusman.fi.
 plusmanager.fi.
@@ -294926,7 +294961,6 @@ pluspuu.fi.
 pluspuutalot.fi.
 plusraejuusto.fi.
 plusrahka.fi.
-plusrakennuspalvelu.fi.
 plusrakentajat.fi.
 plussa-apteekki.fi.
 plussa-kortti.fi.
@@ -295286,7 +295320,6 @@ pocadel.fi.
 pocal.fi.
 pocca.fi.
 poccachews.fi.
-pocha.fi.
 pockargard.fi.
 pocketbar.fi.
 pocketdoor.fi.
@@ -297843,7 +297876,6 @@ popstudio.fi.
 popstudiomerch.fi.
 popstudiomerchs.fi.
 popsy.fi.
-poptail.fi.
 poptakaus.fi.
 poptaksit.fi.
 poptaloushetki.fi.
@@ -300851,7 +300883,6 @@ preston.fi.
 prestonrentals.fi.
 prestopsh.fi.
 prestorant.fi.
-prestosuurpelto.fi.
 prestotammisaari.fi.
 pret-a-manger.fi.
 pret.fi.
@@ -300866,6 +300897,7 @@ pretigxi.fi.
 pretium.fi.
 pretiumseed.fi.
 pretix.fi.
+prettly.fi.
 pretty.fi.
 prettybirdy.fi.
 prettybitprojects.fi.
@@ -301958,6 +301990,7 @@ probis.fi.
 probissolutions.fi.
 probitumen.fi.
 probjectives.fi.
+problackout.fi.
 problade.fi.
 problast.fi.
 problemator.fi.
@@ -302867,7 +302900,6 @@ projektinuotit.fi.
 projektio.fi.
 projektiohjaus.fi.
 projektion.fi.
-projektiosaaja.fi.
 projektiosaaminen.fi.
 projektipaallikkovuokraus.fi.
 projektipaivat.fi.
@@ -304211,6 +304243,7 @@ proviisoriyhdistys.fi.
 proviita.fi.
 proviitala.fi.
 provija.fi.
+provikka.fi.
 proviko.fi.
 provilis.fi.
 provilla.fi.
@@ -307612,7 +307645,6 @@ pussitupa.fi.
 pusskiss.fi.
 pussukka.fi.
 pussy.fi.
-pussypools.fi.
 pustek.fi.
 pusti.fi.
 pustulaarinenpsori.fi.
@@ -308179,6 +308211,7 @@ puukauppa.fi.
 puukauppaa.fi.
 puukauppamatti.fi.
 puukauppamestari.fi.
+puukauppamestarit.fi.
 puukauppapaikka.fi.
 puukaveri.fi.
 puuke.fi.
@@ -309083,6 +309116,7 @@ pxview.fi.
 py-lehti.fi.
 py.fi.
 pya.fi.
+pybank.fi.
 pycnogenol.fi.
 pygmalion.fi.
 pyha-adventures.fi.
@@ -310676,7 +310710,6 @@ r-salomaa.fi.
 r-sarkon.fi.
 r-service.fi.
 r-shop.fi.
-r-skid.fi.
 r-soft.fi.
 r-steel.fi.
 r-stenvall.fi.
@@ -311857,6 +311890,7 @@ rahkone.fi.
 rahkonen.fi.
 rahkonrappuset.fi.
 rahkostensukuseura.fi.
+rahkuli.fi.
 rahmacoffee.fi.
 rahmqvist.fi.
 rahmqvistavico.fi.
@@ -312392,7 +312426,6 @@ raivaussaha.fi.
 raivaussahat.fi.
 raivaussahatyot.fi.
 raivaussiivous.fi.
-raivausterapiaa.fi.
 raivax.fi.
 raivi.fi.
 raivion-mtp.fi.
@@ -313406,6 +313439,7 @@ rakennuspalveluengblom.fi.
 rakennuspalveluenlund.fi.
 rakennuspalveluervasti.fi.
 rakennuspalvelueskola.fi.
+rakennuspalveluetevat.fi.
 rakennuspalveluforville.fi.
 rakennuspalvelufrifeldt.fi.
 rakennuspalveluh2.fi.
@@ -314108,6 +314142,7 @@ rakevi.fi.
 rakframe.fi.
 rakge.fi.
 rakgem.fi.
+rakhimov.fi.
 rakhm.fi.
 rakhuolto.fi.
 rakidea.fi.
@@ -315046,7 +315081,6 @@ rantal.fi.
 rantala-niemi.fi.
 rantala.fi.
 rantalaauditing.fi.
-rantalahighland.fi.
 rantalahti.fi.
 rantalainen.fi.
 rantalainenaudit.fi.
@@ -315060,6 +315094,7 @@ rantalanliha.fi.
 rantalanlomatila.fi.
 rantalanmuatila.fi.
 rantalanrahti.fi.
+rantalanrakennusjakiinteistohuolto.fi.
 rantalansauna.fi.
 rantalansaunalle.fi.
 rantalarent.fi.
@@ -315867,6 +315902,7 @@ ratio-electric.fi.
 ratio.fi.
 ratiocoffee.fi.
 ratioev.fi.
+ratiolegal.fi.
 ratiolex.fi.
 ration1.fi.
 rational.fi.
@@ -318468,6 +318504,7 @@ realest8.fi.
 realestate-lidl.fi.
 realestate.fi.
 realestateapp.fi.
+realestateav.fi.
 realestateespoo.fi.
 realestatehelsinki.fi.
 realestatelawyer.fi.
@@ -320870,6 +320907,7 @@ remonttipeli.fi.
 remonttipirkanmaa.fi.
 remonttipiste.fi.
 remonttipojat.fi.
+remonttipolku.fi.
 remonttipori.fi.
 remonttiporvoo.fi.
 remonttipro.fi.
@@ -321161,7 +321199,6 @@ rengas-arvostelu.fi.
 rengas-express.fi.
 rengas-guru.fi.
 rengas-helsinki.fi.
-rengas-jg.fi.
 rengas-online.fi.
 rengas-outlet.fi.
 rengas-savotta.fi.
@@ -322766,6 +322803,7 @@ restotec.fi.
 restow.fi.
 restproduct.fi.
 restra.fi.
+restrituals.fi.
 restroom.fi.
 restuff.fi.
 restuuli.fi.
@@ -323515,6 +323553,7 @@ rewellcenter.fi.
 rewellclub.fi.
 rewellnights.fi.
 rewellpartners.fi.
+rewelly.fi.
 rewenda.fi.
 rewenu.fi.
 rewenuoy.fi.
@@ -324617,7 +324656,6 @@ rikitec.fi.
 rikivioja.fi.
 rikiyaki.fi.
 rikka.fi.
-rikkaatnaiset.fi.
 rikkakasvigeeli.fi.
 rikkaranta.fi.
 rikkaruuvi.fi.
@@ -325420,7 +325458,6 @@ ristoranteroma.fi.
 ristorantescuderia.fi.
 ristoranteuno.fi.
 ristorantevinopino.fi.
-ristorantino.fi.
 ristorappaaja.fi.
 ristorautava.fi.
 ristoreipas.fi.
@@ -327537,6 +327574,7 @@ romuautot.fi.
 romuautoturku.fi.
 romuenkeli.fi.
 romuharju.fi.
+romuhinnat.fi.
 romuistaeroon.fi.
 romukauppa.fi.
 romukauppiaat.fi.
@@ -328732,7 +328770,6 @@ rovaniemiluggage.fi.
 rovanieminightpark.fi.
 rovanieminordmen.fi.
 rovanieminorthernlightstours.fi.
-rovaniemisafari.fi.
 rovaniemisouvenirsshop.fi.
 rovaniemitaksi.fi.
 rovaniemitaxi.fi.
@@ -329268,6 +329305,7 @@ rsamobility.fi.
 rsandell.fi.
 rsaoy.fi.
 rsarauma.fi.
+rsartfoundation.fi.
 rsasoumi.fi.
 rsasuomi.fi.
 rsatv.fi.
@@ -330232,6 +330270,7 @@ runkoputki.fi.
 runkorakennus.fi.
 runkoranta.fi.
 runkoscan.fi.
+runkostudio.fi.
 runkosuojat.fi.
 runkosuunnittelu.fi.
 runkotimpurit.fi.
@@ -332833,6 +332872,7 @@ sadunpaikka.fi.
 sadunpuoti.fi.
 sadunpuutarha.fi.
 sadunravintoneuvonta.fi.
+sadunsankari.fi.
 saduntarha.fi.
 sadutar.fi.
 sadz.fi.
@@ -333792,6 +333832,7 @@ sahkokirjakerho.fi.
 sahkokirjat.fi.
 sahkokiukaat.fi.
 sahkokivela.fi.
+sahkokompassi.fi.
 sahkokonehuolto.fi.
 sahkokonekorjauspursiainen.fi.
 sahkokoulutus.fi.
@@ -334076,7 +334117,6 @@ sahkopoytapalvelu.fi.
 sahkopoytasi.fi.
 sahkopoytastore.fi.
 sahkopriha.fi.
-sahkoprofiili.fi.
 sahkopt.fi.
 sahkopuoti.fi.
 sahkopusa.fi.
@@ -335637,6 +335677,7 @@ salesstudio.fi.
 salessupport.fi.
 salessupportfinland.fi.
 salessupportnordic.fi.
+salestack.fi.
 salestalents.fi.
 saleston.fi.
 salestool.fi.
@@ -337544,7 +337585,6 @@ sanatieto.fi.
 sanatiina.fi.
 sanatkaakkoon.fi.
 sanaton.fi.
-sanatonkirjakerho.fi.
 sanatonviestinta.fi.
 sanatori.fi.
 sanatorium.fi.
@@ -338777,6 +338817,7 @@ sarabee.fi.
 saraca.fi.
 saracenter.fi.
 saraco.fi.
+sarada.fi.
 saradaavittila.fi.
 saradesign.fi.
 saraecohair.fi.
@@ -338811,7 +338852,9 @@ saraku.fi.
 sarakuusivuo.fi.
 sarakylankivi.fi.
 sarakylanmetsastysseura.fi.
+sarala.fi.
 saralahti.fi.
+saralasales.fi.
 saralee.fi.
 saraleekaikkiosaa.fi.
 saralla.fi.
@@ -339261,7 +339304,6 @@ sartesuo.fi.
 sartma.fi.
 sartoriabionda.fi.
 sartorius.fi.
-sartoriuslaiseksi.fi.
 sarukansavusauna.fi.
 saruman.fi.
 sarumanseo.fi.
@@ -340741,7 +340783,6 @@ saunottaja.fi.
 saunottajakoulutus.fi.
 saunotus.fi.
 saunum.fi.
-saunurishop.fi.
 sauoiva.fi.
 sauplast.fi.
 saura.fi.
@@ -341445,7 +341486,6 @@ savoridingcenter.fi.
 savoridingclub.fi.
 savorotisseurs.fi.
 savosec.fi.
-savosec2026.fi.
 savoseniorit.fi.
 savoservice.fi.
 savosolar.fi.
@@ -343705,6 +343745,7 @@ seemagic.fi.
 seemeefree.fi.
 seemore.fi.
 seemoto.fi.
+seen.fi.
 seena.fi.
 seenat.fi.
 seenergia.fi.
@@ -344505,7 +344546,6 @@ selkahuolto.fi.
 selkakanava.fi.
 selkakauppa.fi.
 selkakeskus.fi.
-selkakipu.fi.
 selkakirurgi.fi.
 selkakirurgia.fi.
 selkakirurgiakuopio.fi.
@@ -344570,6 +344610,7 @@ selkodigital.fi.
 selkoespoolainen.fi.
 selkoinsights.fi.
 selkoisannointi.fi.
+selkojohtaminen.fi.
 selkokeskus.fi.
 selkokieli.fi.
 selkokoti.fi.
@@ -347350,6 +347391,7 @@ shittii.fi.
 shittydinner.fi.
 shittyisthenewblack.fi.
 shivaexhale.fi.
+shivataksi.fi.
 shivatemplefinland.fi.
 shivers.fi.
 shizuniversity.fi.
@@ -347653,7 +347695,6 @@ shot.fi.
 shotblocker.fi.
 shotbuffet.fi.
 shotbysokoshotels.fi.
-shotclock.fi.
 shotcut.fi.
 shotit.fi.
 shotobudo.fi.
@@ -348795,6 +348836,7 @@ siistitalo.fi.
 siistitiimi.fi.
 siistitila.fi.
 siistitleffat.fi.
+siistitmimmit.fi.
 siistitsavelet.fi.
 siistiturku.fi.
 siistiup.fi.
@@ -352010,6 +352052,7 @@ siteshop.fi.
 sitesignal.fi.
 sitesound.fi.
 sitestack.fi.
+sitetalkoy.fi.
 siteteollisuus.fi.
 sitetransport.fi.
 sitevisio.fi.
@@ -354154,6 +354197,7 @@ slidup.fi.
 slightlyoffline.fi.
 sliik.fi.
 sliipperi.fi.
+slikspil.fi.
 slim.fi.
 slimchickens.fi.
 slime.fi.
@@ -358673,6 +358717,7 @@ sorinsirkus.fi.
 sorinstudio.fi.
 sorja.fi.
 sorjalax.fi.
+sorjanleirit.fi.
 sorjaproductions.fi.
 sorje.fi.
 sorjosenlomamokit.fi.
@@ -359469,6 +359514,7 @@ source.fi.
 source360.fi.
 sourcecode.fi.
 sourcecreative.fi.
+sourcefinland.fi.
 sourcehill.fi.
 sourcehub.fi.
 sourcemosis.fi.
@@ -360177,6 +360223,7 @@ specto.fi.
 spector.fi.
 spectra.fi.
 spectrababy.fi.
+spectrabyglimakra.fi.
 spectral.fi.
 spectralblue.fi.
 spectran.fi.
@@ -362621,6 +362668,7 @@ staffup.fi.
 staffy.fi.
 stafi.fi.
 stafix.fi.
+stafsjo.fi.
 staftek.fi.
 staga.fi.
 stagahaku.fi.
@@ -362881,7 +362929,6 @@ stanleyinteractive.fi.
 stanleysecurity.fi.
 stanleysecuritysolution.fi.
 stanleysecuritysolutions.fi.
-stanleysplumbing.fi.
 stanleytools.fi.
 stanleyworks.fi.
 stannah.fi.
@@ -364114,7 +364161,6 @@ stiila.fi.
 stiili.fi.
 stiina.fi.
 stiinankoti.fi.
-stik-elekter.fi.
 stik.fi.
 stikily.fi.
 stil-form.fi.
@@ -364719,6 +364765,7 @@ storybook.fi.
 storyboundcrm.fi.
 storyboundstudio.fi.
 storybrand.fi.
+storycom.fi.
 storycomposing.fi.
 storycraft.fi.
 storydots.fi.
@@ -365954,6 +366001,7 @@ studiomilight.fi.
 studiomindflow.fi.
 studiominola.fi.
 studiomintti.fi.
+studiomiraellis.fi.
 studiomirkakurkela.fi.
 studiomj.fi.
 studiomm.fi.
@@ -366942,6 +366990,7 @@ sukos.fi.
 sukrin.fi.
 sukrini.fi.
 sukrs.fi.
+sukru.fi.
 suksela.fi.
 sukset.fi.
 suksetkaappiin.fi.
@@ -367684,7 +367733,6 @@ sunnys.fi.
 sunnysafari.fi.
 sunnysnack.fi.
 sunnystories.fi.
-suno.fi.
 sunoco.fi.
 sunohjaus.fi.
 sunolemus.fi.
@@ -370203,6 +370251,7 @@ suomidigi.fi.
 suomidisco.fi.
 suomidomain.fi.
 suomiedm.fi.
+suomiennen.fi.
 suomiensin.fi.
 suomiespanjaseura.fi.
 suomiesports.fi.
@@ -370480,6 +370529,7 @@ suomisomeawards.fi.
 suomisote.fi.
 suomispa.fi.
 suomispam.fi.
+suomispin.fi.
 suomisport.fi.
 suomisportliitto.fi.
 suomisportpalvelu.fi.
@@ -374586,6 +374636,7 @@ tacticalritual.fi.
 tacticalstore.fi.
 tacticaltraining.fi.
 tacticaltrainingsolutions.fi.
+tacticoach.fi.
 tacticoolmedicfinland.fi.
 tacticstrategy.fi.
 tactimed.fi.
@@ -374840,6 +374891,7 @@ tahkotools.fi.
 tahkotours.fi.
 tahkotrailrun.fi.
 tahkotrails.fi.
+tahkova.fi.
 tahkovaara.fi.
 tahkovaria.fi.
 tahkovariavillage.fi.
@@ -375292,6 +375344,7 @@ taideyhdistysharha.fi.
 taideyliopisto.fi.
 taido.fi.
 taidogas.fi.
+taidoistatyopoluiksi.fi.
 taidojarvenpaa.fi.
 taidolla.fi.
 taidollajatunteella.fi.
@@ -376785,6 +376838,7 @@ taksipalveluvisio.fi.
 taksipalveluvoltti.fi.
 taksipalveluylinen.fi.
 taksiparoni.fi.
+taksipekkalukkari.fi.
 taksipekkarinen.fi.
 taksipello.fi.
 taksiperille.fi.
@@ -380535,6 +380589,7 @@ tarjalkv.fi.
 tarjamajuri.fi.
 tarjamakela.fi.
 tarjamunther.fi.
+tarjamustonen.fi.
 tarjanhelmi.fi.
 tarjanne.fi.
 tarjannelaiva.fi.
@@ -380753,7 +380808,6 @@ tarkoitus.fi.
 tarkopa.fi.
 tarkos.fi.
 tarkoy.fi.
-tarla.fi.
 tarlab.fi.
 tarlogo.fi.
 tarmac.fi.
@@ -381152,6 +381206,7 @@ tasavire.fi.
 tasavirta.fi.
 tasavirtastimulaatio.fi.
 tasavirtastimulaatiohoito.fi.
+tasawatti.fi.
 tasc.fi.
 taschen.fi.
 tascomm.fi.
@@ -381295,7 +381350,6 @@ tasmasauna.fi.
 tasmaseos.fi.
 tasmatalo.fi.
 tasmatalous.fi.
-tasmateippi.fi.
 tasmaterveys.fi.
 tasmatili.fi.
 tasmatoihin.fi.
@@ -383840,6 +383894,7 @@ teippijaliima.fi.
 teippikauppa.fi.
 teippikellari.fi.
 teippikeskus.fi.
+teippiklinikka.fi.
 teippikone.fi.
 teippilabra.fi.
 teippilate.fi.
@@ -384485,7 +384540,6 @@ tekstiimi.fi.
 tekstijakuvat.fi.
 tekstijatarina.fi.
 tekstikone.fi.
-tekstikunkku.fi.
 tekstikuva.fi.
 tekstilinja.fi.
 tekstilservice.fi.
@@ -384867,6 +384921,7 @@ telinetori.fi.
 telinetukku.fi.
 telineturvallisuus.fi.
 telineturvallisuuskortti.fi.
+telinevuokra.fi.
 telinevuokraamo.fi.
 telinevuokraus.fi.
 telineyksikko.fi.
@@ -387752,7 +387807,6 @@ texduo.fi.
 texet.fi.
 texmari.fi.
 texmas.fi.
-texmexkampanja.fi.
 texmoda.fi.
 texoknit.fi.
 texporssi.fi.
@@ -388025,6 +388079,7 @@ thatsmine.fi.
 thatstudio.fi.
 thatworks.fi.
 thauto.fi.
+thautokoulu.fi.
 thavainto.fi.
 thaw.fi.
 thawgear.fi.
@@ -388497,6 +388552,7 @@ thelittlemermaidmovie.fi.
 thelittleonekirppis.fi.
 thelittlevillage.fi.
 thelive.fi.
+thelma.fi.
 thelmamakikyronsaatio.fi.
 thelocal.fi.
 theloft.fi.
@@ -389479,7 +389535,6 @@ ticcan.fi.
 ticcola.fi.
 ticcucaccu.fi.
 ticforum.fi.
-ticino.fi.
 tickbar.fi.
 ticker.fi.
 tickers.fi.
@@ -390580,7 +390635,6 @@ tiiamarinkukkamaa.fi.
 tiiamarjaphillips.fi.
 tiiamatilainen.fi.
 tiiamente.fi.
-tiianjuhlatarvike.fi.
 tiianpiha.fi.
 tiiantaival.fi.
 tiiaojala.fi.
@@ -390833,6 +390887,7 @@ tiirankuusi.fi.
 tiiranlinna.fi.
 tiirarobotics.fi.
 tiirat.fi.
+tiirata.fi.
 tiiri.fi.
 tiirikkala.fi.
 tiirinki.fi.
@@ -393019,7 +393074,6 @@ timetorelax.fi.
 timetospice.fi.
 timetostay.fi.
 timetotell.fi.
-timetothink.fi.
 timetracker.fi.
 timetravels.fi.
 timetrek.fi.
@@ -394385,6 +394439,7 @@ tmibremer.fi.
 tmicaspianfernelius.fi.
 tmidefiks.fi.
 tmieekakorhonen.fi.
+tmieemelimakiturja.fi.
 tmieijapihlajamaki.fi.
 tmieijarantanen.fi.
 tmielinafeliz.fi.
@@ -397744,6 +397799,7 @@ tourist.fi.
 touristinformation.fi.
 tourkompassi.fi.
 tourman.fi.
+tourmania.fi.
 tourmesh.fi.
 tourn.fi.
 tournament.fi.
@@ -398617,6 +398673,7 @@ traktoauto.fi.
 traktordack.fi.
 traktorgroup.fi.
 traktori.fi.
+traktorierp.fi.
 traktorihuoltooulujarvi.fi.
 traktorijakonepalvelu.fi.
 traktorijatzit.fi.
@@ -401294,7 +401351,6 @@ ttkodit.fi.
 ttkonetalo.fi.
 ttkorttihaku.fi.
 ttkorvat.fi.
-ttkotiapu.fi.
 ttkoy.fi.
 ttkplus.fi.
 ttkrekisteri.fi.
@@ -403736,6 +403792,7 @@ tupaswilla.fi.
 tupatarvike.fi.
 tupatec.fi.
 tupateko.fi.
+tupatekorakennus.fi.
 tupatoveri.fi.
 tupatuottajat.fi.
 tupauunit.fi.
@@ -405865,6 +405922,7 @@ tuurintupa.fi.
 tuurinvalutuote.fi.
 tuurinyosailo.fi.
 tuuriparille.fi.
+tuuriplay.fi.
 tuuriralli.fi.
 tuuriresorts.fi.
 tuurisport.fi.
@@ -406394,6 +406452,7 @@ twostarscreations.fi.
 twostep.fi.
 twostories.fi.
 twothings.fi.
+twovectors.fi.
 twoway.fi.
 twowaydoor.fi.
 twowaylogistics.fi.
@@ -407622,7 +407681,6 @@ uasgolf.fi.
 uashalli.fi.
 uasinfo.fi.
 uasjournal.fi.
-uaskoulutus.fi.
 uaspath.fi.
 uasprep.fi.
 uat-ncards-extendedcovers.fi.
@@ -407964,6 +408022,7 @@ uhkoilankennel.fi.
 uhkola.fi.
 uhkoy.fi.
 uhku.fi.
+uhl.fi.
 uhlgrenarttu.fi.
 uhma.fi.
 uhmu.fi.
@@ -411179,7 +411238,6 @@ urkumiehet.fi.
 urkund.fi.
 urkupaivat.fi.
 urkurakentamo.fi.
-urkutaiteilija.fi.
 urkuyofestival.fi.
 urla.fi.
 urls.fi.
@@ -412092,7 +412150,6 @@ uulacreative.fi.
 uulagroup.fi.
 uulakodit.fi.
 uulakoti.fi.
-uulala.fi.
 uulan.fi.
 uularakennus.fi.
 uuleo.fi.
@@ -412713,6 +412770,7 @@ uxum.fi.
 uxv30.fi.
 uxvision.fi.
 uy.fi.
+uyannaexport.fi.
 uyk.fi.
 uyle.fi.
 uys.fi.
@@ -413138,6 +413196,7 @@ vaarojenrakentajat.fi.
 vaarojensanomat.fi.
 vaarojenvaeltajat.fi.
 vaarojenvesi.fi.
+vaaros.fi.
 vaarre.fi.
 vaarti.fi.
 vaartinkammi.fi.
@@ -414190,7 +414249,6 @@ vaikuttavuussijoittaminen.fi.
 vaikuttavuussijoitus.fi.
 vaikuttavuustieto.fi.
 vaikuttavuusvideo.fi.
-vaikuttavuusviestinta.fi.
 vaikutuksessa.fi.
 vaikutusaly.fi.
 vaikutuspalvelut.fi.
@@ -414809,6 +414867,7 @@ valdia.fi.
 valdis.fi.
 valdolaiset.fi.
 valdoor.fi.
+valdora.fi.
 valea.fi.
 valeaiti.fi.
 valeclothing.fi.
@@ -419666,6 +419725,7 @@ vauhkonen.fi.
 vauhti-kasino.fi.
 vauhti-vaunu.fi.
 vauhti.fi.
+vauhtia.fi.
 vauhtiaalto.fi.
 vauhtiajot.fi.
 vauhticasino-com.fi.
@@ -420753,7 +420813,6 @@ vekplv.fi.
 vekrabond.fi.
 vekrak.fi.
 vekranor.fi.
-veks.fi.
 vekseli.fi.
 veksi.fi.
 veksiivousoy.fi.
@@ -422090,6 +422149,7 @@ veridicanova.fi.
 veridoequity.fi.
 verifi.fi.
 verifico.fi.
+verified-caller.fi.
 verified-dev.fi.
 verified.fi.
 verifiedglobal.fi.
@@ -423389,7 +423449,6 @@ vesikot.fi.
 vesikoulu.fi.
 vesikoulutus.fi.
 vesikouru.fi.
-vesikourujenpuhdistus.fi.
 vesikourut.fi.
 vesikuljetus.fi.
 vesikulutus.fi.
@@ -427457,7 +427516,6 @@ villatorppari.fi.
 villatossu.fi.
 villatremondo.fi.
 villatulikallio.fi.
-villatunturi.fi.
 villatunturihelmi.fi.
 villatunturituuli.fi.
 villatuominen.fi.
@@ -428614,6 +428672,7 @@ virastotalo.fi.
 virate.fi.
 viraudio.fi.
 virbac.fi.
+virbapalvelut.fi.
 virbeing.fi.
 virbela.fi.
 vircon.fi.
@@ -429386,7 +429445,6 @@ visaskiteam.fi.
 visatek.fi.
 visatofinland.fi.
 visatupa.fi.
-visavision.fi.
 visaxion.fi.
 viscom.fi.
 viscotec.fi.
@@ -430310,6 +430368,7 @@ visualistimarianna.fi.
 visualistit.fi.
 visualize.fi.
 visualizer.fi.
+visualizer360.fi.
 visualkodit.fi.
 visualkult.fi.
 visualleader.fi.
@@ -431097,7 +431156,6 @@ vkyllonen.fi.
 vl-hair.fi.
 vl-tech.fi.
 vl-timber.fi.
-vl-valrak.fi.
 vl-vaskela.fi.
 vl.fi.
 vlab.fi.
@@ -432492,7 +432550,6 @@ voxbalance.fi.
 voxberg.fi.
 voxbox.fi.
 voxbridge.fi.
-voxcasino.fi.
 voxer.fi.
 voxeway.fi.
 voxhumana.fi.
@@ -433526,7 +433583,6 @@ vuokraakone.fi.
 vuokraakontti.fi.
 vuokraakoodari.fi.
 vuokraakoru.fi.
-vuokraakoti.fi.
 vuokraakurottaja.fi.
 vuokraalaakari.fi.
 vuokraalava.fi.
@@ -434025,6 +434081,7 @@ vuollet.fi.
 vuolletalo.fi.
 vuolte.fi.
 vuolteenaho.fi.
+vuolto.fi.
 vuolu.fi.
 vuolukivi.fi.
 vuolukivitakka.fi.
@@ -436441,6 +436498,7 @@ webinet.fi.
 webinfo.fi.
 webink.fi.
 webinnovations.fi.
+webinsights.fi.
 webio.fi.
 webiocms.fi.
 webis.fi.
@@ -438694,6 +438752,7 @@ wilsonsports.fi.
 wilsontool.fi.
 wilsu.fi.
 wiltec.fi.
+wiltek.fi.
 wiltrain.fi.
 wiluni.fi.
 wilweb.fi.
@@ -438772,6 +438831,7 @@ windefend.fi.
 windelligence.fi.
 windellriikonendesign.fi.
 winden.fi.
+windera.fi.
 windescon.fi.
 windestate.fi.
 windexpertise.fi.
@@ -442067,6 +442127,7 @@ xn--cellokeittit-fjb.fi.
 xn--cellokyn-7za.fi.
 xn--centtil-cxa.fi.
 xn--chatlkri-4zaab.fi.
+xn--chatlkrit-z2aab.fi.
 xn--chlprssi-q4a.fi.
 xn--chtti-hra.fi.
 xn--cityhenkilst-ejbc.fi.
@@ -443955,6 +444016,7 @@ xn--ihmisentekem-rcba.fi.
 xn--ihmisksitys-q8a.fi.
 xn--ihmisttarvitaanaina-lwb.fi.
 xn--ihmisyydenrell-fibae.fi.
+xn--iholkri-8waab.fi.
 xn--ihonni-euaa.fi.
 xn--ihoystvllisempi-5kbb.fi.
 xn--iikanpyrvarikko-7kb81a.fi.
@@ -444296,11 +444358,13 @@ xn--jhdytin-5waa.fi.
 xn--jhdytinpalvelu-5hba.fi.
 xn--jhdytys-5waa.fi.
 xn--jhdytyshuolto-bfba.fi.
+xn--jhileet-5waa.fi.
 xn--jhlmp-ira2k.fi.
 xn--jhmlinen-1zabb.fi.
 xn--jhonka-buaa.fi.
 xn--jhovi-graa.fi.
 xn--jhy-qlaa.fi.
+xn--jhyll-graae.fi.
 xn--jiim-noa.fi.
 xn--jjlmp-ira2k.fi.
 xn--jkaappi-5waa.fi.
@@ -445103,6 +445167,7 @@ xn--kenktuontix-o8a.fi.
 xn--kenkverkkokauppa-ynb.fi.
 xn--kenkviikko-t5a.fi.
 xn--kentnni-8waba.fi.
+xn--kentt-kra.fi.
 xn--kentthuolto-p8a.fi.
 xn--kenttkeitti-p8a4v.fi.
 xn--kenttsafka-u5a.fi.
@@ -445640,7 +445705,6 @@ xn--knig-5qa.fi.
 xn--kniginkulma-rfb.fi.
 xn--kninki-wxa.fi.
 xn--knne-loaa.fi.
-xn--knnefestival-gcba.fi.
 xn--knnekohta-v2aa.fi.
 xn--knniruni-0za.fi.
 xn--knnspalvelutampere-ltba49a.fi.
@@ -448447,6 +448511,7 @@ xn--nelitliikkuu-7ib.fi.
 xn--nelivarasto-ufb.fi.
 xn--neliville-37a.fi.
 xn--neljnsuora-t5a.fi.
+xn--neljsnyts-y2ac2t.fi.
 xn--nenepsy-5wa.fi.
 xn--neneristysselvitys-ktba.fi.
 xn--neni-koaa.fi.
@@ -448593,6 +448658,7 @@ xn--nkymttmtlapset-5hbdd63a.fi.
 xn--nkyr-koae.fi.
 xn--nkyv-load.fi.
 xn--nkyvill-5wag.fi.
+xn--nkyvksiasti-l8ad.fi.
 xn--nkyvmedia-v2ad.fi.
 xn--nkyvt-grad.fi.
 xn--nkyvx-grad.fi.
@@ -449537,7 +449603,6 @@ xn--porvoonviemrihuolto-qwb.fi.
 xn--porvoonympristterveydenhuolto-9pc67c.fi.
 xn--porvootnn-12aba.fi.
 xn--posionermkit-ncb7w.fi.
-xn--posionympristpalvelut-e2b23b.fi.
 xn--potenssilke-t8aa.fi.
 xn--potenssilkkeet-eiba.fi.
 xn--potilaanlkrilehti-yqbab.fi.
@@ -449992,7 +450057,6 @@ xn--ravintolajrjestelm-utbi.fi.
 xn--ravintolajyvnen-clb.fi.
 xn--ravintolakuningaspitjnmki-4ecbc.fi.
 xn--ravintolalahnajrvi-ztb.fi.
-xn--ravintolalemplnaurinko-d5bab.fi.
 xn--ravintolamets-nfb.fi.
 xn--ravintolapre-pcb.fi.
 xn--ravintolarys-rcb.fi.
@@ -456861,6 +456925,7 @@ yovedenwaeltajat.fi.
 yovel.fi.
 yovida.fi.
 yovilkka.fi.
+yovome.fi.
 yovunio.fi.
 yovuoro.fi.
 yoy.fi.
@@ -457071,7 +457136,6 @@ yrityksellekotisivut.fi.
 yrityksellewebhotelli.fi.
 yrityksen-matka.fi.
 yrityksen-matkojen.fi.
-yrityksenapukadet.fi.
 yrityksenarvo.fi.
 yrityksendigitalous.fi.
 yrityksenhoito.fi.
@@ -458571,6 +458635,7 @@ zentro.fi.
 zentry.fi.
 zenventures.fi.
 zenvest.fi.
+zenviora.fi.
 zenvise.fi.
 zenwave.fi.
 zenwire.fi.
